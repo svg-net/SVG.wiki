@@ -4,10 +4,14 @@ The release versions are NuGet releases.
 ## Unreleased
 
 #### Fixes
+* prevent crash if `use` element has no reference
+* fixed handling of `fill=currentColor`
 
 ## [Version 2.4.0](https://www.nuget.org/packages/Svg/2.4.0)
 
 #### Enhancements
+  * added basic support for CSS text-transform 
+  * added optional size parameter to `SvgDocument.Draw()`
   * allow relative paths for image URLs
   * improved path drawing performance
   * added XML Header to conform according to SVG spec ([PR #269](https://github.com/vvvv/SVG/pull/269))
@@ -18,19 +22,31 @@ The release versions are NuGet releases.
   * added automatic unit test execution after check-in in AppVeyor
 
 #### Fixes
+  * fixed display of rounded caps for dashed lines using dasharray (see [#191](https://github.com/vvvv/SVG/issues/191))
+  * fixed calculation of percentage units in 'y' (see [#329](https://github.com/vvvv/SVG/issues/329))
+  * fixed calculation of percentage units in `stroke-width` (see [#338](https://github.com/vvvv/SVG/issues/338))
+  * fixed display of `dasharray` with odd number (see [#58](https://github.com/vvvv/SVG/issues/58))
+  * fixed font alignment for "middle" and "end" (see [#385](https://github.com/vvvv/SVG/issues/385))
+  * fixed handling of `stroke-dashoffset` (see [#388](https://github.com/vvvv/SVG/issues/388))
+  * fixed font shorthand parsing
+  * fixed case insensitive enum parsing
+  * ignore cycles in `use` elements to prevent crash
+  * fixes bounds calculation for `use` elements
+  * corrected DPI calculation to fix text positioning for printing 
+  * ignore `textLength` attribute if X attribute is list
   * fixed drawing of SvgFont objects
-  * fixed adjustment if lengthAdjust='spacingAndGlyphs' (see [#373](https://github.com/vvvv/SVG/issues/373))
-  * fixed SvgAttrribute reflection for .Net core
-  * fixed default value for preserveAspectRatio attribute 
+  * fixed adjustment if `lengthAdjust='spacingAndGlyphs'` (see [#373](https://github.com/vvvv/SVG/issues/373))
+  * fixed SvgAttribute reflection for .Net core
+  * fixed default value for `preserveAspectRatio` attribute 
   * fixed path parsing mistaking 'E' as a command instead of an exponent
   * fixed image opacity
-  * fixed usage of ms colortranslator class
+  * fixed usage of `ms colortranslator` class
   * fixed inproper use of UTF8Encoding
-  * fixed runtime error after accessing added SvgText element (see [#332](https://github.com/vvvv/SVG/issues/332)) 
-  * fixed rendering error due to invalid ColorBlend position
-  * fixed inheriting text-anchor and baseline-shift attributes
+  * fixed runtime error after accessing added `SvgText` element (see [#332](https://github.com/vvvv/SVG/issues/332)) 
+  * fixed rendering error due to invalid `ColorBlend` position
+  * fixed inheriting `text-anchor` and `baseline-shift` attributes
   * prevent crashes on zero length segments or paths
   * fixed handling of nested SVGs (see [#244](https://github.com/vvvv/SVG/issues/244))
-  * fixed crash in use elements with transformation (see [#64](https://github.com/vvvv/SVG/issues/64)) 
+  * fixed crash in `use` elements with transformation (see [#64](https://github.com/vvvv/SVG/issues/64)) 
   * fixed overflow handling for view boxes (see [#279](https://github.com/vvvv/SVG/issues/279))
   * bounds in path based elements did not consider transformations (see [#281](https://github.com/vvvv/SVG/issues/281))
