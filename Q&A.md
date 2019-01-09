@@ -15,3 +15,36 @@ Once I'm done, I render the first SVG to an Image. When any of the 'animating' e
 (from [#219](https://github.com/vvvv/SVG/issues/219), by @jonthysell)
 
 SVG.NET requires the System.Drawing namespace, which is not available in UWP. See http://stackoverflow.com/questions/31545389/windows-universal-app-with-system-drawing-and-possible-alternative.
+
+## How to render an SVG image to a single-color bitmap image?
+
+(from [#366](https://github.com/vvvv/SVG/issues/366), by @UweKeim)
+
+I was able to find a solution with the following fragment:
+
+```csharp
+var svgDoc = SvgDocument.Open<SvgDocument>(svgFilePath, null);
+
+// Recursively change all nodes.
+processNodes(svgDoc.Descendants(), new SvgColourServer(Color.DarkGreen));
+
+var bitmap = svgDoc.Draw();
+```
+
+together with this function:
+
+```csharp
+private void processNodes(IEnumerable<SvgElement> nodes, SvgPaintServer colorServer)
+{
+    foreach (var node in nodes)
+    {
+        if (node.Fill != SvgPaintServer.None) node.Fill = colorServer;
+        if (node.Color != SvgPaintServer.None) node.Color = colorServer;
+        if (node.StopColor != SvgPaintServer.None) node.StopColor = colorServer;
+        if (node.Stroke != SvgPaintServer.None) node.Stroke = colorServer;
+
+        processNodes(node.Descendants(), colorServer);
+    }
+}
+```
+
