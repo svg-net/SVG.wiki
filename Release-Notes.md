@@ -1,15 +1,15 @@
 # SVG.NET Release Notes
 The release versions are NuGet releases.
 
-## Unreleased
+## Unreleased (master)
 
-#### Fixes
+### Fixes
 * prevent crash if `use` element has no reference
 * fixed handling of `fill=currentColor`
 
 ## [Version 2.4.0](https://www.nuget.org/packages/Svg/2.4.0)
 
-#### Enhancements
+### Enhancements
   * added basic support for CSS text-transform 
   * added optional size parameter to `SvgDocument.Draw()`
   * allow relative paths for image URLs
@@ -17,11 +17,11 @@ The release versions are NuGet releases.
   * added XML Header to conform according to SVG spec ([PR #269](https://github.com/vvvv/SVG/pull/269))
   * added support for removing Byte Order Mark (BOM) ([PR #269](https://github.com/vvvv/SVG/pull/269))
 
-#### Infrastructure
+### Infrastructure
   * added copy of license
   * added automatic unit test execution after check-in in AppVeyor
 
-#### Fixes
+### Fixes
   * fixed display of rounded caps for dashed lines using dasharray (see [#191](https://github.com/vvvv/SVG/issues/191))
   * fixed calculation of percentage units in 'y' (see [#329](https://github.com/vvvv/SVG/issues/329))
   * fixed calculation of percentage units in `stroke-width` (see [#338](https://github.com/vvvv/SVG/issues/338))
