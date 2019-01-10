@@ -17,7 +17,7 @@ The release versions are NuGet releases.
   * added XML Header to conform according to SVG spec ([PR #269](https://github.com/vvvv/SVG/pull/269))
   * added support for removing Byte Order Mark (BOM) ([PR #269](https://github.com/vvvv/SVG/pull/269))
 
-### Infrastructure
+#### Infrastructure
   * added copy of license
   * added automatic unit test execution after check-in in AppVeyor
 
