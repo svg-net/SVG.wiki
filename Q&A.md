@@ -1,3 +1,6 @@
+This is currently a collection of answered questions in issues that have been closed meanwhile.
+The format of the page is preliminary and maybe changed if more questions accumulate.
+
 ## How to re-render an SVG faster?
 
 (from [#327](https://github.com/vvvv/SVG/issues/327), by @flemingtech)
@@ -48,3 +51,8 @@ private void processNodes(IEnumerable<SvgElement> nodes, SvgPaintServer colorSer
 }
 ```
 
+## How to render only a specific SvgElement?
+
+(from [#403](https://github.com/vvvv/SVG/issues/403), by @ievgennaida)
+
+Use `element.RenderElement();`.
