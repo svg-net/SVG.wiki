@@ -4,8 +4,9 @@ The release versions are NuGet releases.
 ## Unreleased (master)
 
 ### Fixes
-* prevent crash if `use` element has no reference
-* fixed handling of `fill=currentColor`
+* consider transformation for all svg element bounds (see [#331](https://github.com/vvvv/SVG/issues/331))
+* prevent crash if `use` element has no reference (see [#323](https://github.com/vvvv/SVG/issues/323))
+* fixed handling of `fill=currentColor` (see [#398](https://github.com/vvvv/SVG/issues/398))
 
 ## [Version 2.4.0](https://www.nuget.org/packages/Svg/2.4.0)
 
