@@ -4,6 +4,8 @@ The release versions are NuGet releases.
 ## Unreleased (master)
 
 ### Fixes
+* regression: missing scaling if rendering into a bitmap with defined size 
+  (see [#405](https://github.com/vvvv/SVG/issues/405))
 * consider transformation for all svg element bounds (see [#331](https://github.com/vvvv/SVG/issues/331))
 * prevent crash if `use` element has no reference (see [#323](https://github.com/vvvv/SVG/issues/323))
 * fixed handling of `fill=currentColor` (see [#398](https://github.com/vvvv/SVG/issues/398))
