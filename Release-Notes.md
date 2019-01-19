@@ -3,6 +3,10 @@ The release versions are NuGet releases.
 
 ## Unreleased (master)
 
+### Changes
+* `ExCSS` lives now in the `Svg` namespace to avoid namespace collusions 
+  (see [#408](https://github.com/vvvv/SVG/issues/408))
+
 ### Fixes
 * regression: missing scaling if rendering into a bitmap with defined size 
   (see [#405](https://github.com/vvvv/SVG/issues/405))
