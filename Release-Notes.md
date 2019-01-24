@@ -8,6 +8,7 @@ The release versions are NuGet releases.
   (see [#408](https://github.com/vvvv/SVG/issues/408))
 
 ### Fixes
+* fixed calcualtion of percentage values (PR [#410](https://github.com/vvvv/SVG/pull/410))
 * regression: missing scaling if rendering into a bitmap with defined size 
   (see [#405](https://github.com/vvvv/SVG/issues/405))
 * consider transformation for all svg element bounds (see [#331](https://github.com/vvvv/SVG/issues/331))
