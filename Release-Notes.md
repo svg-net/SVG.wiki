@@ -8,6 +8,7 @@ The release versions are NuGet releases.
   (see [#408](https://github.com/vvvv/SVG/issues/408))
 
 ### Fixes
+* fixed handling of url IDs enclosed in apostrophes (see [#345](https://github.com/vvvv/SVG/issues/345)) 
 * fixed calculation of percentage values (PR [#410](https://github.com/vvvv/SVG/pull/410))
 * regression: missing scaling if rendering into a bitmap with defined size 
   (see [#405](https://github.com/vvvv/SVG/issues/405))
