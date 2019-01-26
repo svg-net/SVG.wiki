@@ -3,6 +3,10 @@ The release versions are NuGet releases.
 
 ## Unreleased (master)
 
+### Fixes
+
+
+## [Version 2.4.1](https://www.nuget.org/packages/Svg/2.4.1)
 ### Changes
 * `ExCSS` lives now in the `Svg` namespace to avoid namespace collusions 
   (see [#408](https://github.com/vvvv/SVG/issues/408))
