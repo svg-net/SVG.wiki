@@ -3,8 +3,22 @@ The release versions are NuGet releases.
 
 ## Unreleased (master)
 
-### Fixes
+### Enhancements
+* added font manager to allow user-defined font handling 
+  (see PR [#414](https://github.com/vvvv/SVG/pull/414)) 
 
+### Fixes
+* added handling of referenced viewBox scaling in "use" elements 
+* handle special case where path consists of a single move command 
+  (see [#223](https://github.com/vvvv/SVG/issues/223))
+* correctly write fill-rule, clip-rule and named color attributes as lower case
+  (see [#272](https://github.com/vvvv/SVG/issues/272))
+* several fixes for markers:
+  * added support for marker attributes in groups
+  * partly fixed marker appearance (stroke and fill color, scaling, deafult orientation)
+  * apply transformations in the marker drawing element (see [#215](https://github.com/vvvv/SVG/issues/215))
+  * correctly show mid markers for paths with Bezier curves
+  * handle markers on paths with successive equal points
 
 ## [Version 2.4.1](https://www.nuget.org/packages/Svg/2.4.1)
 ### Changes
