@@ -56,3 +56,7 @@ private void processNodes(IEnumerable<SvgElement> nodes, SvgPaintServer colorSer
 (from [#403](https://github.com/vvvv/SVG/issues/403), by @ievgennaida)
 
 Use `element.RenderElement();`.
+
+## How to render an SVG document to a bitmap in another size?
+
+Use `SvgDocument.Draw(int rasterWidth, int rasterHeight)`. If one of the values is 0, it it set to preserve the aspect ratio, if both values are given, the aspect ratio is ignored.
