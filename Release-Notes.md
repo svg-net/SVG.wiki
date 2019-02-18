@@ -8,6 +8,10 @@ The release versions are NuGet releases.
   (see PR [#414](https://github.com/vvvv/SVG/pull/414)) 
 
 ### Fixes
+* fixed writing of RGBA colors (see [#129](https://github.com/vvvv/SVG/issues/129))
+* fixed writing of custom styles (see [#129](https://github.com/vvvv/SVG/issues/129))
+* fixed handling of default values for radial gradients (see [#397](https://github.com/vvvv/SVG/issues/397))
+* allow empty value for style property (see [#318](https://github.com/vvvv/SVG/issues/318))
 * added handling of referenced viewBox scaling in "use" elements 
 * handle special case where path consists of a single move command 
   (see [#223](https://github.com/vvvv/SVG/issues/223))
