@@ -8,6 +8,7 @@ The release versions are NuGet releases.
   (see PR [#414](https://github.com/vvvv/SVG/pull/414)) 
 
 ### Fixes
+* fixed default font size (caused text not to be displayed, see [#419](https://github.com/vvvv/SVG/issues/419))
 * fixed writing of RGBA colors (see [#129](https://github.com/vvvv/SVG/issues/129))
 * fixed writing of custom styles (see [#129](https://github.com/vvvv/SVG/issues/129))
 * fixed handling of default values for radial gradients (see [#397](https://github.com/vvvv/SVG/issues/397))
