@@ -72,3 +72,14 @@ So issues when using System.Drawing are indeed possible when using in a non inte
 System.Drawing was initially not really created for service usage, so you *can* use it, but really need to be aware of possible issues. For example, see this article: https://photosauce.net/blog/post/5-reasons-you-should-stop-using-systemdrawing-from-aspnet
 
 I believe there are some parallelisation tests in the UnitTest suite, since the SVG component did have some concurrency issues in the past. The parallelisation tests show that some parallel work is possible, but upping the limit will show you that resource issues are to be expected under large loads. When failing, System.Drawing will often not fail gracefully, but will often crash with some meaningless error (which makes debugging pretty hard sometimes).  
+
+## How to change the SvgUnit DPI?
+
+(from [#313](https://github.com/vvvv/SVG/issues/313), by @KieranSmartMP)
+
+`SvgUnit` takes the DPI (which is called `Ppi` here) from the document. This is set to the system DPI at creation time, but can be set to another value afterwards, e.g. 
+```c#
+  doc = SvgDocument();
+  doc.Ppi = 200;
+  ...
+```
