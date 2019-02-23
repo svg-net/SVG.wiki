@@ -8,6 +8,7 @@ The release versions are NuGet releases.
   (see PR [#414](https://github.com/vvvv/SVG/pull/414)) 
 
 ### Fixes
+* fixed handling of invalid hex color and whitespace after hex color (see [#399](https://github.com/vvvv/SVG/issues/399))
 * fixed default font size (caused text not to be displayed, see [#419](https://github.com/vvvv/SVG/issues/419))
 * fixed writing of RGBA colors (see [#129](https://github.com/vvvv/SVG/issues/129))
 * fixed writing of custom styles (see [#129](https://github.com/vvvv/SVG/issues/129))
