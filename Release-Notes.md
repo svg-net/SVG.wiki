@@ -3,6 +3,7 @@ The release versions are NuGet releases.
 
 ## Unreleased (master)
 
+## [Version 2.4.2](https://www.nuget.org/packages/Svg/2.4.2)
 ### Enhancements
 * added font manager to allow user-defined font handling 
   (see PR [#414](https://github.com/vvvv/SVG/pull/414)) 
