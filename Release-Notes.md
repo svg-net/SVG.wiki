@@ -3,6 +3,10 @@ The release versions are NuGet releases.
 
 ## Unreleased (master)
 
+### Fixes
+* fixed opacity attribute (see PR [#433](https://github.com/vvvv/SVG/pull/433))
+* fixed bounds calculation with stroke (see PR [#433](https://github.com/vvvv/SVG/pull/433))
+
 ## [Version 2.4.2](https://www.nuget.org/packages/Svg/2.4.2)
 ### Enhancements
 * added font manager to allow user-defined font handling 
