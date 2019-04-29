@@ -4,6 +4,7 @@ The release versions are NuGet releases.
 ## Unreleased (master)
 
 ### Fixes
+* fixed boundary drawing with corner and stroke (see PR [#444](https://github.com/vvvv/SVG/pull/444))
 * fixed rendering with fill opacity 0 (see [#437](https://github.com/vvvv/SVG/issues/437))
 * fixed opacity attribute (see PR [#433](https://github.com/vvvv/SVG/pull/433))
 * fixed bounds calculation with stroke (see PR [#433](https://github.com/vvvv/SVG/pull/433))
