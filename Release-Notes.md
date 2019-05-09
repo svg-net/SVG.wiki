@@ -3,6 +3,10 @@ The release versions are NuGet releases.
 
 ## Unreleased (master)
 
+### Fixes
+* fixed stack overflow crash on images with relative size 
+  (see [#436](https://github.com/vvvv/SVG/issues/436))
+
 ## [Version 2.4.3](https://www.nuget.org/packages/Svg/2.4.3)
 ### Fixes
 * fixed boundary drawing with corner and stroke (see PR [#444](https://github.com/vvvv/SVG/pull/444))
