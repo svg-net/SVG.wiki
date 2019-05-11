@@ -3,6 +3,9 @@ The release versions are NuGet releases.
 
 ## Unreleased (master)
 
+### Enhancements
+* add support for .NET Core 2.2 (see PR [#448](https://github.com/vvvv/SVG/pull/448))
+
 ### Fixes
 * fixed stack overflow crash on images with relative size 
   (see [#436](https://github.com/vvvv/SVG/issues/436))
