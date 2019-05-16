@@ -7,6 +7,10 @@ The release versions are NuGet releases.
 * add support for .NET Core 2.2 (see PR [#448](https://github.com/vvvv/SVG/pull/448))
 
 ### Fixes
+* fixed default input values for filter primitives
+* fixed parsing of float values in color matrixes and colors on non-English systems
+* fixed xlink:href value format (see PR [#455](https://github.com/vvvv/SVG/pull/455))
+* support various formats of URL string (see PR [#454](https://github.com/vvvv/SVG/pull/454))
 * fixed stack overflow crash on images with relative size 
   (see [#436](https://github.com/vvvv/SVG/issues/436))
 
