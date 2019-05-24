@@ -4,9 +4,16 @@ The release versions are NuGet releases.
 ## Unreleased (master)
 
 ### Enhancements
-* add support for .NET Core 2.2 (see PR [#448](https://github.com/vvvv/SVG/pull/448))
+* added support for .NET Core 2.2 (see PR [#448](https://github.com/vvvv/SVG/pull/448))
+* allow ID start with a number (see [#138](https://github.com/vvvv/SVG/issues/138))
+* added support for embedded SVG in data URIs (see [#71](https://github.com/vvvv/SVG/issues/71)
+  and [#220](https://github.com/vvvv/SVG/issues/220))
+* support `auto-start-reverse` value for marker orientation (see PR [458](https://github.com/vvvv/SVG/pull/458)) 
 
 ### Fixes
+* fixed rendering bug for text on path using very large font
+  (see PR [#468](https://github.com/vvvv/SVG/pull/468))
+* avoid exception in nested SVGs without size (see [#460](https://github.com/vvvv/SVG/issues/460))
 * fixed default input values for filter primitives
 * fixed parsing of float values in color matrixes and colors on non-English systems
 * fixed xlink:href value format (see PR [#455](https://github.com/vvvv/SVG/pull/455))
