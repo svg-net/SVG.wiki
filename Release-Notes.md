@@ -8,9 +8,11 @@ The release versions are NuGet releases.
 * allow ID start with a number (see [#138](https://github.com/vvvv/SVG/issues/138))
 * added support for embedded SVG in data URIs (see [#71](https://github.com/vvvv/SVG/issues/71)
   and [#220](https://github.com/vvvv/SVG/issues/220))
-* support `auto-start-reverse` value for marker orientation (see PR [458](https://github.com/vvvv/SVG/pull/458)) 
+* support `auto-start-reverse` value for marker orientation (see PR [#458](https://github.com/vvvv/SVG/pull/458)) 
 
 ### Fixes
+* fixed handling of spaces for `xml:space="default"` (see PR [#471](https://github.com/vvvv/SVG/pull/471))
+* fixed crash if more than font have the same name (see [#452](https://github.com/vvvv/SVG/issues/452))
 * fixed rendering bug for text on path using very large font
   (see PR [#468](https://github.com/vvvv/SVG/pull/468))
 * avoid exception in nested SVGs without size (see [#460](https://github.com/vvvv/SVG/issues/460))
