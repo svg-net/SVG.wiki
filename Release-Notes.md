@@ -3,6 +3,9 @@ The release versions are NuGet releases.
 
 ## Unreleased (master)
 
+**Note:** this is the first version that supports .NET Core alongside .NET.
+To build it yourself, you need at least Visual Studio 2017 due to the added multi-platform support.
+
 ### Enhancements
 * added support for .NET Core 2.2 (see PR [#448](https://github.com/vvvv/SVG/pull/448))
 * allow ID start with a number (see [#138](https://github.com/vvvv/SVG/issues/138))
