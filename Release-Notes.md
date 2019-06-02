@@ -14,6 +14,8 @@ To build it yourself, you need at least Visual Studio 2017 due to the added mult
 * support `auto-start-reverse` value for marker orientation (see PR [#458](https://github.com/vvvv/SVG/pull/458)) 
 
 ### Fixes
+* fixed crash with unsupported pseudo classes (see [#315](https://github.com/vvvv/SVG/issues/315))
+* fixes wrong text position in some scenarios (see PR [#475](https://github.com/vvvv/SVG/pull/475))
 * fixed handling of spaces for `xml:space="default"` (see PR [#471](https://github.com/vvvv/SVG/pull/471))
 * fixed crash if more than font have the same name (see [#452](https://github.com/vvvv/SVG/issues/452))
 * fixed rendering bug for text on path using very large font
