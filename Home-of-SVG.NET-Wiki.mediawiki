@@ -1,0 +1,5 @@
+Welcome to the SVG wiki!
+
+You can find here the [[Release Notes|Release Notes]] and a small [[Q&A|collection of answered questions]].
+
+Feel free to add content you think is missing!
