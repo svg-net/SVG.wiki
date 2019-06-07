@@ -89,3 +89,12 @@ I believe there are some parallelisation tests in the UnitTest suite, since the 
 (from [#250](https://github.com/vvvv/SVG/issues/250), by @Radzhab)
 
 If you try to open a very large SVG file in your application, it may crash, because .NET refuses to allocate that much contiguous memory, even if it could do so in theory. This is done to avoid processes to consume too much memory and slow down the system. Nothing we can do about this - you may catch this exception in your application and inform the user, or try to resize your SVG document and retry.
+
+## How to add a custom attribute to an SVG element?
+
+(from [#481](https://github.com/vvvv/SVG/issues/481), by @lroye)
+
+Custom attributes are publicly accessible as a collection, you can add an attribute like this:
+```C#
+    element.CustomAttributes[attributeName] = attributeValue;
+```
