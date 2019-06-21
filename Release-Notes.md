@@ -13,7 +13,12 @@ To build it yourself, you need at least Visual Studio 2017 due to the added mult
   and [#220](https://github.com/vvvv/SVG/issues/220))
 * support `auto-start-reverse` value for marker orientation (see PR [#458](https://github.com/vvvv/SVG/pull/458)) 
 
+### Infrastructure
+* use NUnit instead of MSTest for unit tests (see [#420](https://github.com/vvvv/SVG/issues/420))
+
 ### Fixes
+* Fixed incorrect clip region (see [#363](https://github.com/vvvv/SVG/issues/363))
+* Fixed overflow error on 1 character text with tspan (see [#488](https://github.com/vvvv/SVG/issues/488))
 * fixed crash with unsupported pseudo classes (see [#315](https://github.com/vvvv/SVG/issues/315))
 * fixes wrong text position in some scenarios (see PR [#475](https://github.com/vvvv/SVG/pull/475))
 * fixed handling of spaces for `xml:space="default"` (see PR [#471](https://github.com/vvvv/SVG/pull/471))
