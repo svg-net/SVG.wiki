@@ -99,7 +99,7 @@ Custom attributes are publicly accessible as a collection, you can add an attrib
     element.CustomAttributes[attributeName] = attributeValue;
 ```
 
-## I'm getting a NullRefererenceExcption if running under Linux or MacOs
+## I'm getting a NullReferenceException if running under Linux or MacOs
 
 (from [#494](https://github.com/vvvv/SVG/pull/495#issuecomment-505429874), by @ErlendSB)
 
