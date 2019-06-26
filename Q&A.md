@@ -98,3 +98,24 @@ Custom attributes are publicly accessible as a collection, you can add an attrib
 ```C#
     element.CustomAttributes[attributeName] = attributeValue;
 ```
+
+## I'm getting a NullRefererenceExcption if running under Linux or MacOs
+
+(from [#494](https://github.com/vvvv/SVG/pull/495#issuecomment-505429874), by @ErlendSB)
+
+This happens if libgdiplus is not installed under Linux or MacOs - libgdiplus is need for the implementation of System.Drawing.Common.
+There is a [packaging project on Github](https://github.com/CoreCompat/libgdiplus-packaging) that helps installing that, here are the installation instructions (copied here for convenience):
+
+### Using libgdiplus on Ubuntu Linux
+
+You can install libgdiplus on Ubuntu Linux using the Quamotion PPA. Follow these steps:
+```
+sudo add-apt-repository ppa:quamotion/ppa
+sudo apt-get update
+sudo apt-get install -y libgdiplus
+```
+### Using libgdiplus on macOS
+
+On macOS, add a reference to the runtime.osx.10.10-x64.CoreCompat.System.Drawing package:
+
+```dotnet add package runtime.osx.10.10-x64.CoreCompat.System.Drawing```
