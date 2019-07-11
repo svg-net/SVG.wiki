@@ -130,3 +130,18 @@ When building from source-code you can also uncomment the
   </ItemGroup> -->
 ``` 
 block in the Svg.csproj file.
+
+### Validating GDI+ capabilities
+
+If you want to make sure the executing system is capable of using the GDI+ features, you can use one of the functions available on the SvgDocument class.
+
+If you only want to get a boolean telling whether the capabilities are available, please use the following code:
+```
+bool hasGdiCapabilities = SvgDocument.SystemIsGdiPlusCapable();
+```
+
+If you want to ensure the capabilities and let an error be thrown when these are not available, please use the following code:
+```
+SvgDocument.EnsureSystemIsGdiPlusCapable();
+```
+This function will throw a SvgGdiPlusCannotBeLoadedException if the capabilities are not available.
