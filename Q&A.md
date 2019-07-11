@@ -128,4 +128,5 @@ When building from source-code you can also uncomment the
 <!-- <ItemGroup Condition="'$(TargetFramework)' == 'netcoreapp2.2'">
     <PackageReference Include="runtime.osx.10.10-x64.CoreCompat.System.Drawing" Version="5.6.20" />
   </ItemGroup> -->
-``` block in the Svg.csproj file.
+``` 
+block in the Svg.csproj file.
