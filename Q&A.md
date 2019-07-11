@@ -99,12 +99,15 @@ Custom attributes are publicly accessible as a collection, you can add an attrib
     element.CustomAttributes[attributeName] = attributeValue;
 ```
 
-## I'm getting a NullReferenceException if running under Linux or MacOs
+## I'm getting a SvgGdiPlusCannotBeLoadedException if running under Linux or MacOs
 
-(from [#494](https://github.com/vvvv/SVG/pull/495#issuecomment-505429874), by @ErlendSB)
+(see [#494](https://github.com/vvvv/SVG/pull/495#issuecomment-505429874), by @ErlendSB)
 
-This happens if libgdiplus is not installed under Linux or MacOs - libgdiplus is need for the implementation of System.Drawing.Common.
+This happens if libgdiplus is not installed under Linux or MacOs - libgdiplus is need for the implementation of System.Drawing.Common. The system will validate gdi+ capabilities when calling SvgDocument.Open(), if the gdi+ capabilities are not available, you will receive a SvgGdiPlusCannotBeLoadedException. 
+
 There is a [packaging project on Github](https://github.com/CoreCompat/libgdiplus-packaging) that helps installing that, here are the installation instructions (copied here for convenience):
+
+Older versions of the package threw a NullReferenceException when calling the SvgDocument.Open function. The cause of these errors was the same. Newer releases (since version 3.0), will yield a more descriptive exception as described above.
 
 ### Using libgdiplus on Ubuntu Linux
 
@@ -119,3 +122,10 @@ sudo apt-get install -y libgdiplus
 On macOS, add a reference to the runtime.osx.10.10-x64.CoreCompat.System.Drawing package:
 
 ```dotnet add package runtime.osx.10.10-x64.CoreCompat.System.Drawing```
+
+When building from source-code you can also uncomment the 
+```
+<!-- <ItemGroup Condition="'$(TargetFramework)' == 'netcoreapp2.2'">
+    <PackageReference Include="runtime.osx.10.10-x64.CoreCompat.System.Drawing" Version="5.6.20" />
+  </ItemGroup> -->
+``` block in the Svg.csproj file.
