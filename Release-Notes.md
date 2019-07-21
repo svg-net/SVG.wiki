@@ -8,6 +8,7 @@ To build it yourself, you need at least Visual Studio 2017 due to the added mult
 
 ### Enhancements
 * added support for .NET Core 2.2 (see PR [#448](https://github.com/vvvv/SVG/pull/448))
+* handle missing gdi+ library on MacOs or Linux by a descriptive exception (see [#501](https://github.com/vvvv/SVG/issues/501))
 * allow ID start with a number (see [#138](https://github.com/vvvv/SVG/issues/138))
 * added support for embedded SVG in data URIs (see [#71](https://github.com/vvvv/SVG/issues/71)
   and [#220](https://github.com/vvvv/SVG/issues/220))
@@ -15,10 +16,20 @@ To build it yourself, you need at least Visual Studio 2017 due to the added mult
 
 ### Infrastructure
 * use NUnit instead of MSTest for unit tests (see [#420](https://github.com/vvvv/SVG/issues/420))
+* added automatic git versioning
 
 ### Fixes
-* Fixed incorrect clip region (see [#363](https://github.com/vvvv/SVG/issues/363))
-* Fixed overflow error on 1 character text with tspan (see [#488](https://github.com/vvvv/SVG/issues/488))
+* prevent crash on reading entities (see [#518](https://github.com/vvvv/SVG/issues/518))
+* fixed saving of attributes with default value (see [PR #520](https://github.com/vvvv/SVG/pull/520))
+* fixed determination of OS type (see [PR #517](https://github.com/vvvv/SVG/pull/517))
+* fixed writing of custom style attributes (see [#507](https://github.com/vvvv/SVG/issues/507))
+* handle overlapping caps by joining the lines (see [#508](https://github.com/vvvv/SVG/issues/508))
+* correctly handle style attributes in top level svg element (see [#391](https://github.com/vvvv/SVG/issues/391))
+* fixed incorrect rendering if stroke-dasharray value is none (see [PR #504](https://github.com/vvvv/SVG/pull/504))
+* prevent exception for zero bounds and opacity not one (see [#479](https://github.com/vvvv/SVG/issues/479))
+* make sure mask elements are written back to svg (see [#271](https://github.com/vvvv/SVG/issues/271))
+* fixed incorrect clip region (see [#363](https://github.com/vvvv/SVG/issues/363))
+* fixed overflow error on 1 character text with tspan (see [#488](https://github.com/vvvv/SVG/issues/488))
 * fixed crash with unsupported pseudo classes (see [#315](https://github.com/vvvv/SVG/issues/315))
 * fixes wrong text position in some scenarios (see PR [#475](https://github.com/vvvv/SVG/pull/475))
 * fixed handling of spaces for `xml:space="default"` (see PR [#471](https://github.com/vvvv/SVG/pull/471))
