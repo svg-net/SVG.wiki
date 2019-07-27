@@ -1,6 +1,9 @@
 This is currently a collection of answered questions in issues that have been closed meanwhile.
 The format of the page is preliminary and maybe changed if more questions accumulate.
 
+## How to get started
+Please use our getting started article on the wiki to get started with installation and implementation of the SVG library: https://github.com/vvvv/SVG/wiki/Getting-started
+
 ## How to re-render an SVG faster?
 
 (from [#327](https://github.com/vvvv/SVG/issues/327), by @flemingtech)
