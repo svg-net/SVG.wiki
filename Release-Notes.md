@@ -18,7 +18,16 @@ To build it yourself, you need at least Visual Studio 2017 due to the added mult
 * use NUnit instead of MSTest for unit tests (see [#420](https://github.com/vvvv/SVG/issues/420))
 * added automatic git versioning
 
+### Documentation
+* added "Getting Started" Wiki page
+
 ### Fixes
+* avoid adding a null system font (see [#528](https://github.com/vvvv/SVG/issues/528))
+* fixed missing text drawing (see [#84](https://github.com/vvvv/SVG/issues/84))
+* fixed y2 default value for SvgLinearGradientServer (see [PR #530](https://github.com/vvvv/SVG/pull/530))
+* fixed incorrect parsing of some float values for non-English cultures
+  (see [PR #525](https://github.com/vvvv/SVG/pull/525) and [#526](https://github.com/vvvv/SVG/pull/526))
+* fixed pattern drawing (see [#280](https://github.com/vvvv/SVG/issues/280))
 * prevent crash on reading entities (see [#518](https://github.com/vvvv/SVG/issues/518))
 * fixed saving of attributes with default value (see [PR #520](https://github.com/vvvv/SVG/pull/520))
 * fixed determination of OS type (see [PR #517](https://github.com/vvvv/SVG/pull/517))
