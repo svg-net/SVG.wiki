@@ -2,6 +2,11 @@
 
 Depending on the way you want to work with the library you can consume the SVG library through Nuget, or roll your own binary from the sources or a personal fork of the sources. 
 
+### Which version to choose?
+There are 2 major supported versions at the moment. A version 2.4.* and a version 3.0.*. The 2.4.* is a .NET Framework specific version (non .NET Core compatible) which can be considered rather stable for use within a .NET project. The 3.0 version is a more recent version with added .NET Core compatibility and the possibility to run the package in .NET Core projects on Windows, Linux and Mac. The .NET framework compatibility is also maintained, which allows you to use the package in the regular .NET framework (version 3.5 and above). The 3.0 version also contains some bugfixes which are not (yet) in the 2.4 version, but this is a limited set and if required these fixes can be merged into the 2.4 version on request.
+
+If you are going to use the package for the first time, your best bet is to go for the 3.0 version, this allows you for maximum flexibility and portability. If you are already using version 2.4 or use other libraries depending on the 2.4 versions you can also upgrade, but there is a possibility that you might encounter compatibility issues/errors. The library is under unit-tests, but a 100% guaranteed equality between the 3.0 and 2.4 versions cannot be given. If you are working with the .NET framework version you are likely to encounter no big issues, but if you switch to the .NET core version or switch platforms (e.g. to Mac or Linux) you need to test and validate the calling code to be sure everything keeps working as expected.
+
 ### Installing through Nuget
 The library is available as Nuget in the public nuget feed (https://www.nuget.org/packages/Svg/). Depending on your development stack you can add it to your code base.
 
