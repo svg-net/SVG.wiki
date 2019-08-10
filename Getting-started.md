@@ -49,9 +49,11 @@ sudo apt-get install -y libgdiplus
 ### MacOs
 Mac does not require you to install a system-wide package, but allows you to use a compatibility package that is included in the application. This package can be included in the SVG component if you roll your own version from source, this can be achieved by altering the Svg.csproj file and un-comment the following block of code:
 ```
-<!-- <ItemGroup Condition="'$(TargetFramework)' == 'netcoreapp2.2'">
-    <PackageReference Include="runtime.osx.10.10-x64.CoreCompat.System.Drawing" Version="5.6.20" />
-  </ItemGroup> -->
+<!-- 
+<ItemGroup Condition="'$(TargetFramework)' == 'netcoreapp2.2'">
+  <PackageReference Include="runtime.osx.10.10-x64.CoreCompat.System.Drawing" Version="5.8.64" />
+</ItemGroup> 
+-->
 ```
 This will link the CoreCompat package in the project, if you make a project reference to the Svg.csproject the consuming application/library will automatically also include the CoreCompat package.
 
