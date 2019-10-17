@@ -1,7 +1,2 @@
-Welcome to the SVG wiki!
+The documentation for the SVG libary can be found in the [GitHub Pages](http://vvvv.github.io/SVG/).
 
-Check out the [[Getting-started|Getting Started]] guide to find out how to install and use the library.
-
-You can also find here the [[Release Notes|Release Notes]] and a small [[Q&A|collection of answered questions]].
-
-Feel free to add content you think is missing!
